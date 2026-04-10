@@ -1,0 +1,20 @@
+# Python environments
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database
+*.db
+*.sqlite3
+
+# Env vars
+.env
+
+# Uploads mock directory
+uploads/
+
+# OS Files
+.DS_Store
+Thumbs.db
